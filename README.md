@@ -41,7 +41,7 @@ Every interactive graph in this course follows a consistent visual standard:
 
 The website is live and available at:
 
-**[https://Aintuition-Academy.github.io/Gravity-with-AI/](https://Aintuition-Academy.github.io/Gravity-with-AI/)**
+**[https://Ecointuition-Academy.github.io/Gravity-with-AI/](https://ecointuition-academy.github.io/Gravity-with-AI/)**
 
 ---
 
